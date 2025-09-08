@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro - Emprendimiento ECCI</title>
+    <link rel="stylesheet" href="CSS3/style.css">
+</head>
+<body>
+    <!-- Encabezado institucional -->
+    <header class="header">
+        <img src="assets/ecci_logo.png" alt="Logo Universidad ECCI" class="logo">
+        <h1>Registro de Emprendimiento</h1>
+    </header>
+
+    <main class="main-content">
+        <form action="#" method="post" enctype="multipart/form-data" class="formulario">
+            
+            <!-- Datos personales -->
+            <fieldset>
+                <legend>Datos Personales</legend>
+                <label for="nombre">Nombre completo*:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="cedula">Cédula*:</label>
+                <input type="text" id="cedula" name="cedula" pattern="[0-9]{6,12}" required>
+
+                <label for="celular">Celular*:</label>
+                <input type="tel" id="celular" name="celular" pattern="3[0-9]{9}" required>
+
+                <label for="correo">Correo electrónico*:</label>
+                <input type="email" id="correo" name="correo" required>
+            </fieldset>
+
+            <!-- Datos del emprendimiento -->
+            <fieldset>
+                <legend>Datos del Emprendimiento</legend>
+                <label for="nombre_emprendimiento">Nombre del emprendimiento*:</label>
+                <input type="text" id="nombre_emprendimiento" name="nombre_emprendimiento" required>
+
+                <label for="categoria">Categoría*:</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="">Seleccione...</option>
+                    <option>Alimentos</option>
+                    <option>Tecnología</option>
+                    <option>Educación</option>
+                    <option>Moda</option>
+                    <option>Servicios</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="descripcion">Descripción*:</label>
+                <textarea id="descripcion" name="descripcion" minlength="30" required></textarea>
+            </fieldset>
+
+            <!-- Contacto y cobertura -->
+            <fieldset>
+                <legend>Contacto y Cobertura</legend>
+                <label for="cobertura">Cobertura:</label>
+                <select id="cobertura" name="cobertura">
+                    <option>Nacional</option>
+                    <option>Regional</option>
+                    <option>Local</option>
+                </select>
+
+                <p>Canales de contacto:</p>
+                <label><input type="checkbox" name="canales" value="WhatsApp"> WhatsApp</label>
+                <label><input type="checkbox" name="canales" value="Instagram"> Instagram</label>
+                <label><input type="checkbox" name="canales" value="Facebook"> Facebook</label>
+                <label><input type="checkbox" name="canales" value="Otro"> Otro</label>
+
+                <label for="logo">Subir logo:</label>
+                <input type="file" id="logo" name="logo" accept="image/*">
+            </fieldset>
+
+            <!-- Consentimientos -->
+            <fieldset>
+                <legend>Consentimientos</legend>
+                <label>
+                    <input type="checkbox" name="consentimiento_datos" required>
+                    Acepto el tratamiento de mis datos personales*
+                </label>
+                <label>
+                    <input type="checkbox" name="consentimiento_publicacion">
+                    Autorizo la publicación de mi emprendimiento en el directorio
+                </label>
+            </fieldset>
+
+            <!-- Comentarios -->
+            <fieldset>
+                <legend>Comentarios</legend>
+                <textarea name="comentarios" placeholder="Escribe tus observaciones aquí..."></textarea>
+            </fieldset>
+
+            <!-- Botones -->
+            <div class="botones">
+                <button type="submit" class="btn-primary">Enviar</button>
+                <button type="reset" class="btn-secondary">Borrar</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Universidad ECCI - Portal de Emprendimiento</p>
+    </footer>
+</body>
+</html>
